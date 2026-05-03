@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNILAG Smart System</title>
+
+<style>
+* { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 750px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 25px;
+    padding: 25px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+h1 { text-align: center; }
+
+.weight-box {
+    display: flex;
+    justify-content: space-between;
+    background: #f1f5f9;
+    padding: 12px;
+    border-radius: 14px;
+    font-size: 0.85rem;
+    margin: 15px 0;
+}
+
+.input-group { margin-bottom: 15px; }
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.total {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+#admissionResult {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: left;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<div style="text-align:center; margin-bottom:10px;">
+    <img src="https://studentportal.unilag.edu.ng/assets/logos/unilag.png" 
+         alt="UNILAG Logo" 
+         style="
+            width:75px;
+            border-radius:50%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            padding:5px;
+            background:white;
+         ">
+    
+    <img src="https://path-to-image-url.jpg" alt="Prezidox Consult Logo" width="200">
+
+</div>
+
+<h1>🎓 UNILAG Smart Calculator</h1>
+
+<div class="weight-box">
+<span>📘 JAMB (50%)</span>
+<span>📚 WAEC (20%)</span>
+<span>✍️ POST-UTME (30%)</span>
+</div>
+
+<!-- JAMB -->
+<div class="input-group">
+<label>JAMB Score</label>
+<input type="number" id="jamb" value="280">
+</div>
+
+<!-- WAEC -->
+<div class="input-group">
+<label>WAEC Subjects</label>
+<div id="waecSubjectsList"></div>
+<div id="waecTotalPoints"></div>
+</div>
+
+<!-- POST -->
+<div class="input-group">
+<label>POST-UTME</label>
+<input type="number" id="postutme" value="24">
+</div>
+
+<!-- COURSE -->
+<div class="input-group">
+<label>Course</label>
+<select id="courseSelect"></select>
+</div>
+
+<!-- STATE -->
+<div class="input-group">
+<label>State</label>
+<select id="stateSelect">
+<option>Lagos</option>
+<option>Ogun</option>
+<option>Oyo</option>
+<option>Osun</option>
+<option>Ondo</option>
+<option>Ekiti</option>
+<option>Others</option>
+</select>
+</div>
+
+<button onclick="computeAggregate()">Calculate</button>
+
+<div class="result">
+<div class="total" id="totalScore">0</div>
+<div id="breakdownText"></div>
+<div id="admissionResult"></div>
+</div>
+
+</div>
+
+<script>
+
+// ===== JSON LOAD =====
+let allData = {};
+fetch("data.json")
+.then(res => res.json())
+.then(data => {
+    allData = data.faculties;
+    populateCourses();
+});
+
+// ===== WAEC SYSTEM =====
+const gradePoints = {A1:4,B2:3.6,B3:3.2,C4:2.8,C5:2.4,C6:2};
+const grades = ["A1","B2","B3","C4","C5","C6"];
+let subjectRows = [];
+
+function buildWAEC() {
+    let container = document.getElementById("waecSubjectsList");
+    container.innerHTML = "";
+    subjectRows = [];
+
+    const fixedSubjects = ["English", "Mathematics"];
+
+    for (let i = 0; i < 5; i++) {
+
+        let row = document.createElement("div");
+        row.style.display = "grid";
+        row.style.gridTemplateColumns = "1fr 1fr";
+        row.style.gap = "10px";
+        row.style.marginBottom = "8px";
+
+        let input = document.createElement("input");
+        let select = document.createElement("select");
+
+        grades.forEach(g => {
+            let opt = document.createElement("option");
+            opt.value = g;
+            opt.textContent = g;
+            select.appendChild(opt);
+        });
+
+        if (i < 2) {
+            input.value = fixedSubjects[i];
+            input.readOnly = true;
+            input.style.background = "#f1f5f9";
+            input.style.fontWeight = "600";
+            input.style.border = "2px solid #3b82f6";
+        } else {
+            input.placeholder = "Enter Subject";
+        }
+
+        row.appendChild(input);
+        row.appendChild(select);
+        container.appendChild(row);
+
+        subjectRows.push({
+            name: input,
+            grade: select
+        });
+    }
+}
+buildWAEC();
+
+function getWAEC() {
+    let total = 0;
+    subjectRows.forEach(r => total += gradePoints[r.grade.value]);
+
+    document.getElementById("waecTotalPoints").innerText =
+        "WAEC Total: " + total.toFixed(1) + " / 20";
+
+    return total;
+}
+
+// ===== COURSES =====
+function populateCourses() {
+    let select = document.getElementById("courseSelect");
+    select.innerHTML = "<option>Select Course</option>";
+
+    for (let f in allData) {
+        for (let c in allData[f]) {
+            let opt = document.createElement("option");
+            opt.value = c;
+            opt.textContent = c + " (" + f + ")";
+            select.appendChild(opt);
+        }
+    }
+}
+
+// ===== ALTERNATIVE =====
+function getAlternative(score, state) {
+    let arr = [];
+
+    for (let f in allData) {
+        for (let c in allData[f]) {
+
+            let data = allData[f][c];
+            let cut = data.catchment[state] || data.merit;
+
+            if (score >= cut) {
+                arr.push({
+                    course: c,
+                    faculty: f,
+                    cut: cut,
+                    diff: score - cut
+                });
+            }
+        }
+    }
+
+    arr.sort((a,b)=>a.diff-b.diff);
+    return arr.slice(0,6);
+}
+
+// ===== MAIN FUNCTION =====
+function computeAggregate() {
+
+    let jamb = document.getElementById("jamb").value / 8;
+    let waec = getWAEC();
+    let post = parseFloat(document.getElementById("postutme").value) || 0;
+
+    let total = jamb + waec + post;
+
+    document.getElementById("totalScore").innerText = total.toFixed(2);
+
+    document.getElementById("breakdownText").innerHTML =
+        `JAMB: ${jamb.toFixed(2)} | WAEC: ${waec.toFixed(2)} | POST: ${post}`;
+
+    let course = document.getElementById("courseSelect").value;
+    let state = document.getElementById("stateSelect").value;
+
+    let found = null;
+
+    for (let f in allData) {
+        if (allData[f][course]) {
+            found = allData[f][course];
+            break;
+        }
+    }
+
+    let box = document.getElementById("admissionResult");
+
+    if (found) {
+
+        let merit = found.merit;
+        let catchment = found.catchment[state] || merit;
+
+        let msg = "";
+
+        if (total >= merit) {
+            msg = "✅ MERIT Admission 🎉";
+        } 
+        else if (total >= catchment) {
+            msg = "🟡 CATCHMENT Admission";
+        } 
+        else {
+            msg = "❌ Not Qualified<br><br>🎯 Try:<br>";
+
+            let alt = getAlternative(total, state);
+
+            if (alt.length > 0) {
+                alt.forEach(a=>{
+                    msg += `➤ ${a.course} (${a.faculty}) - ${a.cut}<br>`;
+                });
+            } else {
+                msg += "No alternatives available.";
+            }
+        }
+
+        msg += `<br><br>Merit: ${merit} | ${state}: ${catchment}`;
+        box.innerHTML = msg;
+    }
+}
+
+</script>
+
+</body>
+</html>

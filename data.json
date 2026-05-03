@@ -1,0 +1,953 @@
+{
+  "faculties": {
+    "Management Sciences": {
+
+      "Accounting": {
+        "merit": 75.7,
+        "catchment": {
+          "Lagos": 72.5,
+          "Ogun": 73.0,
+          "Oyo": 74.0,
+          "Osun": 74.5,
+          "Ondo": 74.0,
+          "Ekiti": 73.5,
+          "Others": 75.7
+        }
+      },
+
+      "Business Administration": {
+        "merit": 69.3,
+        "catchment": {
+          "Lagos": 65.0,
+          "Ogun": 66.0,
+          "Oyo": 67.0,
+          "Osun": 67.5,
+          "Ondo": 67.0,
+          "Ekiti": 66.5,
+          "Others": 69.3
+        }
+      },
+
+      "Banking and Finance": {
+        "merit": 70.35,
+        "catchment": {
+          "Lagos": 66.0,
+          "Ogun": 67.0,
+          "Oyo": 68.0,
+          "Osun": 68.5,
+          "Ondo": 68.0,
+          "Ekiti": 67.5,
+          "Others": 70.35
+        }
+      },
+
+      "Insurance": {
+        "merit": 65.85,
+        "catchment": {
+          "Lagos": 62.0,
+          "Ogun": 63.0,
+          "Oyo": 64.0,
+          "Osun": 64.5,
+          "Ondo": 64.0,
+          "Ekiti": 63.5,
+          "Others": 65.85
+        }
+      },
+
+      "Actuarial Science": {
+        "merit": 64.925,
+        "catchment": {
+          "Lagos": 60.0,
+          "Ogun": 61.0,
+          "Oyo": 62.0,
+          "Osun": 62.5,
+          "Ondo": 62.0,
+          "Ekiti": 61.5,
+          "Others": 64.925
+        }
+      },
+
+      "Taxation": {
+        "merit": 66.4,
+        "catchment": {
+          "Lagos": 62.0,
+          "Ogun": 63.0,
+          "Oyo": 64.0,
+          "Osun": 64.5,
+          "Ondo": 64.0,
+          "Ekiti": 63.5,
+          "Others": 66.4
+        }
+      },
+
+      "Procurement Management": {
+        "merit": 67.175,
+        "catchment": {
+          "Lagos": 63.0,
+          "Ogun": 64.0,
+          "Oyo": 65.0,
+          "Osun": 65.5,
+          "Ondo": 65.0,
+          "Ekiti": 64.5,
+          "Others": 67.175
+        }
+      }
+
+    },
+
+    "Engineering": {
+
+      "Computer Engineering": {
+        "merit": 82.875,
+        "catchment": {
+          "Lagos": 79.0,
+          "Ogun": 80.0,
+          "Oyo": 81.0,
+          "Osun": 81.5,
+          "Ondo": 81.0,
+          "Ekiti": 80.5,
+          "Others": 82.875
+        }
+      },
+
+      "Electrical and Electronics Engineering": {
+        "merit": 79.5,
+        "catchment": {
+          "Lagos": 76.0,
+          "Ogun": 77.0,
+          "Oyo": 78.0,
+          "Osun": 78.5,
+          "Ondo": 78.0,
+          "Ekiti": 77.5,
+          "Others": 79.5
+        }
+      },
+
+      "Mechanical Engineering": {
+        "merit": 78.525,
+        "catchment": {
+          "Lagos": 75.0,
+          "Ogun": 76.0,
+          "Oyo": 77.0,
+          "Osun": 77.5,
+          "Ondo": 77.0,
+          "Ekiti": 76.5,
+          "Others": 78.525
+        }
+      },
+
+      "Systems Engineering": {
+        "merit": 78.225,
+        "catchment": {
+          "Lagos": 74.5,
+          "Ogun": 75.5,
+          "Oyo": 76.5,
+          "Osun": 77.0,
+          "Ondo": 76.5,
+          "Ekiti": 76.0,
+          "Others": 78.225
+        }
+      },
+
+      "Civil Engineering": {
+        "merit": 75.625,
+        "catchment": {
+          "Lagos": 72.0,
+          "Ogun": 73.0,
+          "Oyo": 74.0,
+          "Osun": 74.5,
+          "Ondo": 74.0,
+          "Ekiti": 73.5,
+          "Others": 75.625
+        }
+      },
+
+      "Chemical Engineering": {
+        "merit": 72.8,
+        "catchment": {
+          "Lagos": 69.0,
+          "Ogun": 70.0,
+          "Oyo": 71.0,
+          "Osun": 71.5,
+          "Ondo": 71.0,
+          "Ekiti": 70.5,
+          "Others": 72.8
+        }
+      },
+
+      "Petroleum and Gas Engineering": {
+        "merit": 70.725,
+        "catchment": {
+          "Lagos": 67.0,
+          "Ogun": 68.0,
+          "Oyo": 69.0,
+          "Osun": 69.5,
+          "Ondo": 69.0,
+          "Ekiti": 68.5,
+          "Others": 70.725
+        }
+      },
+
+      "Biomedical Engineering": {
+        "merit": 73.3,
+        "catchment": {
+          "Lagos": 69.5,
+          "Ogun": 70.5,
+          "Oyo": 71.5,
+          "Osun": 72.0,
+          "Ondo": 71.5,
+          "Ekiti": 71.0,
+          "Others": 73.3
+        }
+      },
+
+      "Metallurgical and Materials Engineering": {
+        "merit": 68.5,
+        "catchment": {
+          "Lagos": 64.5,
+          "Ogun": 65.5,
+          "Oyo": 66.5,
+          "Osun": 67.0,
+          "Ondo": 66.5,
+          "Ekiti": 66.0,
+          "Others": 68.5
+        }
+      }
+
+    },
+
+    "Science": {
+
+      "Computer Science": {
+        "merit": 83.425,
+        "catchment": {
+          "Lagos": 80.0,
+          "Ogun": 81.0,
+          "Oyo": 82.0,
+          "Osun": 82.5,
+          "Ondo": 82.0,
+          "Ekiti": 81.5,
+          "Others": 83.425
+        }
+      },
+
+      "Data Science": {
+        "merit": 76.925,
+        "catchment": {
+          "Lagos": 73.0,
+          "Ogun": 74.0,
+          "Oyo": 75.0,
+          "Osun": 75.5,
+          "Ondo": 75.0,
+          "Ekiti": 74.5,
+          "Others": 76.925
+        }
+      },
+
+      "Biochemistry": {
+        "merit": 69.4,
+        "catchment": {
+          "Lagos": 65.5,
+          "Ogun": 66.5,
+          "Oyo": 67.5,
+          "Osun": 68.0,
+          "Ondo": 67.5,
+          "Ekiti": 67.0,
+          "Others": 69.4
+        }
+      },
+
+      "Microbiology": {
+        "merit": 68.075,
+        "catchment": {
+          "Lagos": 64.0,
+          "Ogun": 65.0,
+          "Oyo": 66.0,
+          "Osun": 66.5,
+          "Ondo": 66.0,
+          "Ekiti": 65.5,
+          "Others": 68.075
+        }
+      },
+
+      "Cell Biology and Genetics": {
+        "merit": 68.975,
+        "catchment": {
+          "Lagos": 64.5,
+          "Ogun": 65.5,
+          "Oyo": 66.5,
+          "Osun": 67.0,
+          "Ondo": 66.5,
+          "Ekiti": 66.0,
+          "Others": 68.975
+        }
+      },
+
+      "Statistics": {
+        "merit": 65.925,
+        "catchment": {
+          "Lagos": 61.5,
+          "Ogun": 62.5,
+          "Oyo": 63.5,
+          "Osun": 64.0,
+          "Ondo": 63.5,
+          "Ekiti": 63.0,
+          "Others": 65.925
+        }
+      },
+
+      "Mathematics": {
+        "merit": 63.675,
+        "catchment": {
+          "Lagos": 59.5,
+          "Ogun": 60.5,
+          "Oyo": 61.5,
+          "Osun": 62.0,
+          "Ondo": 61.5,
+          "Ekiti": 61.0,
+          "Others": 63.675
+        }
+      },
+
+      "Physics": {
+        "merit": 60.25,
+        "catchment": {
+          "Lagos": 56.0,
+          "Ogun": 57.0,
+          "Oyo": 58.0,
+          "Osun": 58.5,
+          "Ondo": 58.0,
+          "Ekiti": 57.5,
+          "Others": 60.25
+        }
+      },
+
+      "Chemistry": {
+        "merit": 59.5,
+        "catchment": {
+          "Lagos": 55.5,
+          "Ogun": 56.5,
+          "Oyo": 57.5,
+          "Osun": 58.0,
+          "Ondo": 57.5,
+          "Ekiti": 57.0,
+          "Others": 59.5
+        }
+      },
+
+      "Geology": {
+        "merit": 61.5,
+        "catchment": {
+          "Lagos": 57.5,
+          "Ogun": 58.5,
+          "Oyo": 59.5,
+          "Osun": 60.0,
+          "Ondo": 59.5,
+          "Ekiti": 59.0,
+          "Others": 61.5
+        }
+      },
+
+      "Geophysics": {
+        "merit": 60.5,
+        "catchment": {
+          "Lagos": 56.5,
+          "Ogun": 57.5,
+          "Oyo": 58.5,
+          "Osun": 59.0,
+          "Ondo": 58.5,
+          "Ekiti": 58.0,
+          "Others": 60.5
+        }
+      },
+
+      "Marine Biology": {
+        "merit": 62.5,
+        "catchment": {
+          "Lagos": 58.5,
+          "Ogun": 59.5,
+          "Oyo": 60.5,
+          "Osun": 61.0,
+          "Ondo": 60.5,
+          "Ekiti": 60.0,
+          "Others": 62.5
+        }
+      }
+
+    },
+
+    "Social Sciences": {
+
+      "Mass Communication": {
+        "merit": 74.074,
+        "catchment": {
+          "Lagos": 70.0,
+          "Ogun": 71.0,
+          "Oyo": 72.0,
+          "Osun": 72.5,
+          "Ondo": 72.0,
+          "Ekiti": 71.5,
+          "Others": 74.074
+        }
+      },
+
+      "Economics": {
+        "merit": 73.475,
+        "catchment": {
+          "Lagos": 69.0,
+          "Ogun": 70.0,
+          "Oyo": 71.0,
+          "Osun": 71.5,
+          "Ondo": 71.0,
+          "Ekiti": 70.5,
+          "Others": 73.475
+        }
+      },
+
+      "Public Administration": {
+        "merit": 74.2,
+        "catchment": {
+          "Lagos": 70.5,
+          "Ogun": 71.5,
+          "Oyo": 72.5,
+          "Osun": 73.0,
+          "Ondo": 72.5,
+          "Ekiti": 72.0,
+          "Others": 74.2
+        }
+      },
+
+      "Political Science": {
+        "merit": 68.15,
+        "catchment": {
+          "Lagos": 64.0,
+          "Ogun": 65.0,
+          "Oyo": 66.0,
+          "Osun": 66.5,
+          "Ondo": 66.0,
+          "Ekiti": 65.5,
+          "Others": 68.15
+        }
+      },
+
+      "Psychology": {
+        "merit": 69.7,
+        "catchment": {
+          "Lagos": 65.5,
+          "Ogun": 66.5,
+          "Oyo": 67.5,
+          "Osun": 68.0,
+          "Ondo": 67.5,
+          "Ekiti": 67.0,
+          "Others": 69.7
+        }
+      },
+
+      "Sociology": {
+        "merit": 68.275,
+        "catchment": {
+          "Lagos": 64.5,
+          "Ogun": 65.5,
+          "Oyo": 66.5,
+          "Osun": 67.0,
+          "Ondo": 66.5,
+          "Ekiti": 66.0,
+          "Others": 68.275
+        }
+      },
+
+      "Social Work": {
+        "merit": 66.5,
+        "catchment": {
+          "Lagos": 62.5,
+          "Ogun": 63.5,
+          "Oyo": 64.5,
+          "Osun": 65.0,
+          "Ondo": 64.5,
+          "Ekiti": 64.0,
+          "Others": 66.5
+        }
+      },
+
+      "Geography": {
+        "merit": 65.5,
+        "catchment": {
+          "Lagos": 61.5,
+          "Ogun": 62.5,
+          "Oyo": 63.5,
+          "Osun": 64.0,
+          "Ondo": 63.5,
+          "Ekiti": 63.0,
+          "Others": 65.5
+        }
+      }
+
+    },
+
+    "College of Medicine": {
+
+      "Medicine and Surgery": {
+        "merit": 85.025,
+        "catchment": {
+          "Lagos": 83.0,
+          "Ogun": 84.0,
+          "Oyo": 84.5,
+          "Osun": 85.0,
+          "Ondo": 84.5,
+          "Ekiti": 84.0,
+          "Others": 85.025
+        }
+      },
+
+      "Nursing": {
+        "merit": 79.8,
+        "catchment": {
+          "Lagos": 76.0,
+          "Ogun": 77.0,
+          "Oyo": 78.0,
+          "Osun": 78.5,
+          "Ondo": 78.0,
+          "Ekiti": 77.5,
+          "Others": 79.8
+        }
+      },
+
+      "Radiography": {
+        "merit": 77.375,
+        "catchment": {
+          "Lagos": 73.5,
+          "Ogun": 74.5,
+          "Oyo": 75.5,
+          "Osun": 76.0,
+          "Ondo": 75.5,
+          "Ekiti": 75.0,
+          "Others": 77.375
+        }
+      },
+
+      "Dental Surgery": {
+        "merit": 76.65,
+        "catchment": {
+          "Lagos": 73.0,
+          "Ogun": 74.0,
+          "Oyo": 75.0,
+          "Osun": 75.5,
+          "Ondo": 75.0,
+          "Ekiti": 74.5,
+          "Others": 76.65
+        }
+      },
+
+      "Medical Laboratory Science": {
+        "merit": 74.375,
+        "catchment": {
+          "Lagos": 70.5,
+          "Ogun": 71.5,
+          "Oyo": 72.5,
+          "Osun": 73.0,
+          "Ondo": 72.5,
+          "Ekiti": 72.0,
+          "Others": 74.375
+        }
+      },
+
+      "Physiotherapy": {
+        "merit": 74.725,
+        "catchment": {
+          "Lagos": 71.0,
+          "Ogun": 72.0,
+          "Oyo": 73.0,
+          "Osun": 73.5,
+          "Ondo": 73.0,
+          "Ekiti": 72.5,
+          "Others": 74.725
+        }
+      },
+
+      "Pharmacology": {
+        "merit": 73.125,
+        "catchment": {
+          "Lagos": 69.5,
+          "Ogun": 70.5,
+          "Oyo": 71.5,
+          "Osun": 72.0,
+          "Ondo": 71.5,
+          "Ekiti": 71.0,
+          "Others": 73.125
+        }
+      },
+
+      "Physiology": {
+        "merit": 72.875,
+        "catchment": {
+          "Lagos": 69.0,
+          "Ogun": 70.0,
+          "Oyo": 71.0,
+          "Osun": 71.5,
+          "Ondo": 71.0,
+          "Ekiti": 70.5,
+          "Others": 72.875
+        }
+      },
+
+      "Anatomy": {
+        "merit": 72.4,
+        "catchment": {
+          "Lagos": 68.5,
+          "Ogun": 69.5,
+          "Oyo": 70.5,
+          "Osun": 71.0,
+          "Ondo": 70.5,
+          "Ekiti": 70.0,
+          "Others": 72.4
+        }
+      }
+
+    },
+
+    "Arts": {
+
+      "English": {
+        "merit": 68.175,
+        "catchment": {
+          "Lagos": 64.0,
+          "Ogun": 65.0,
+          "Oyo": 66.0,
+          "Osun": 66.5,
+          "Ondo": 66.0,
+          "Ekiti": 65.5,
+          "Others": 68.175
+        }
+      },
+
+      "Linguistics": {
+        "merit": 72.55,
+        "catchment": {
+          "Lagos": 68.5,
+          "Ogun": 69.5,
+          "Oyo": 70.5,
+          "Osun": 71.0,
+          "Ondo": 70.5,
+          "Ekiti": 70.0,
+          "Others": 72.55
+        }
+      },
+
+      "History and Strategic Studies": {
+        "merit": 70.725,
+        "catchment": {
+          "Lagos": 66.5,
+          "Ogun": 67.5,
+          "Oyo": 68.5,
+          "Osun": 69.0,
+          "Ondo": 68.5,
+          "Ekiti": 68.0,
+          "Others": 70.725
+        }
+      },
+
+      "Creative Arts": {
+        "merit": 69.5,
+        "catchment": {
+          "Lagos": 65.5,
+          "Ogun": 66.5,
+          "Oyo": 67.5,
+          "Osun": 68.0,
+          "Ondo": 67.5,
+          "Ekiti": 67.0,
+          "Others": 69.5
+        }
+      },
+
+      "Philosophy": {
+        "merit": 66.075,
+        "catchment": {
+          "Lagos": 62.0,
+          "Ogun": 63.0,
+          "Oyo": 64.0,
+          "Osun": 64.5,
+          "Ondo": 64.0,
+          "Ekiti": 63.5,
+          "Others": 66.075
+        }
+      },
+
+      "Chinese Studies": {
+        "merit": 68.95,
+        "catchment": {
+          "Lagos": 65.0,
+          "Ogun": 66.0,
+          "Oyo": 67.0,
+          "Osun": 67.5,
+          "Ondo": 67.0,
+          "Ekiti": 66.5,
+          "Others": 68.95
+        }
+      },
+
+      "European Languages and Integration Studies": {
+        "merit": 67.5,
+        "catchment": {
+          "Lagos": 63.5,
+          "Ogun": 64.5,
+          "Oyo": 65.5,
+          "Osun": 66.0,
+          "Ondo": 65.5,
+          "Ekiti": 65.0,
+          "Others": 67.5
+        }
+      }
+
+    },
+
+    "Education": {
+
+      "Education English": {
+        "merit": 68.05,
+        "catchment": {
+          "Lagos": 64.0,
+          "Ogun": 65.0,
+          "Oyo": 66.0,
+          "Osun": 66.5,
+          "Ondo": 66.0,
+          "Ekiti": 65.5,
+          "Others": 68.05
+        }
+      },
+
+      "Education Mathematics": {
+        "merit": 51.075,
+        "catchment": {
+          "Lagos": 47.0,
+          "Ogun": 48.0,
+          "Oyo": 49.0,
+          "Osun": 49.5,
+          "Ondo": 49.0,
+          "Ekiti": 48.5,
+          "Others": 51.075
+        }
+      },
+
+      "Education Biology": {
+        "merit": 55.0,
+        "catchment": {
+          "Lagos": 50.5,
+          "Ogun": 51.5,
+          "Oyo": 52.5,
+          "Osun": 53.0,
+          "Ondo": 52.5,
+          "Ekiti": 52.0,
+          "Others": 55.0
+        }
+      },
+
+      "Education Chemistry": {
+        "merit": 54.0,
+        "catchment": {
+          "Lagos": 49.5,
+          "Ogun": 50.5,
+          "Oyo": 51.5,
+          "Osun": 52.0,
+          "Ondo": 51.5,
+          "Ekiti": 51.0,
+          "Others": 54.0
+        }
+      },
+
+      "Education Physics": {
+        "merit": 53.0,
+        "catchment": {
+          "Lagos": 48.5,
+          "Ogun": 49.5,
+          "Oyo": 50.5,
+          "Osun": 51.0,
+          "Ondo": 50.5,
+          "Ekiti": 50.0,
+          "Others": 53.0
+        }
+      },
+
+      "Education Economics": {
+        "merit": 60.0,
+        "catchment": {
+          "Lagos": 55.5,
+          "Ogun": 56.5,
+          "Oyo": 57.5,
+          "Osun": 58.0,
+          "Ondo": 57.5,
+          "Ekiti": 57.0,
+          "Others": 60.0
+        }
+      },
+
+      "Business Education": {
+        "merit": 59.65,
+        "catchment": {
+          "Lagos": 55.0,
+          "Ogun": 56.0,
+          "Oyo": 57.0,
+          "Osun": 57.5,
+          "Ondo": 57.0,
+          "Ekiti": 56.5,
+          "Others": 59.65
+        }
+      },
+
+      "Educational Administration": {
+        "merit": 58.0,
+        "catchment": {
+          "Lagos": 54.0,
+          "Ogun": 55.0,
+          "Oyo": 56.0,
+          "Osun": 56.5,
+          "Ondo": 56.0,
+          "Ekiti": 55.5,
+          "Others": 58.0
+        }
+      },
+
+      "Guidance and Counselling": {
+        "merit": 57.0,
+        "catchment": {
+          "Lagos": 53.0,
+          "Ogun": 54.0,
+          "Oyo": 55.0,
+          "Osun": 55.5,
+          "Ondo": 55.0,
+          "Ekiti": 54.5,
+          "Others": 57.0
+        }
+      },
+
+      "Health Education": {
+        "merit": 52.675,
+        "catchment": {
+          "Lagos": 48.0,
+          "Ogun": 49.0,
+          "Oyo": 50.0,
+          "Osun": 50.5,
+          "Ondo": 50.0,
+          "Ekiti": 49.5,
+          "Others": 52.675
+        }
+      },
+
+      "Human Kinetics": {
+        "merit": 53.0,
+        "catchment": {
+          "Lagos": 48.5,
+          "Ogun": 49.5,
+          "Oyo": 50.5,
+          "Osun": 51.0,
+          "Ondo": 50.5,
+          "Ekiti": 50.0,
+          "Others": 53.0
+        }
+      }
+
+    },
+
+    "Environmental Sciences": {
+
+      "Architecture": {
+        "merit": 74.0,
+        "catchment": {
+          "Lagos": 70.0,
+          "Ogun": 71.0,
+          "Oyo": 72.0,
+          "Osun": 72.5,
+          "Ondo": 72.0,
+          "Ekiti": 71.5,
+          "Others": 74.0
+        }
+      },
+
+      "Estate Management": {
+        "merit": 65.0,
+        "catchment": {
+          "Lagos": 61.0,
+          "Ogun": 62.0,
+          "Oyo": 63.0,
+          "Osun": 63.5,
+          "Ondo": 63.0,
+          "Ekiti": 62.5,
+          "Others": 65.0
+        }
+      },
+
+      "Urban and Regional Planning": {
+        "merit": 63.0,
+        "catchment": {
+          "Lagos": 59.0,
+          "Ogun": 60.0,
+          "Oyo": 61.0,
+          "Osun": 61.5,
+          "Ondo": 61.0,
+          "Ekiti": 60.5,
+          "Others": 63.0
+        }
+      },
+
+      "Building": {
+        "merit": 62.5,
+        "catchment": {
+          "Lagos": 58.5,
+          "Ogun": 59.5,
+          "Oyo": 60.5,
+          "Osun": 61.0,
+          "Ondo": 60.5,
+          "Ekiti": 60.0,
+          "Others": 62.5
+        }
+      },
+
+      "Quantity Surveying": {
+        "merit": 64.5,
+        "catchment": {
+          "Lagos": 60.5,
+          "Ogun": 61.5,
+          "Oyo": 62.5,
+          "Osun": 63.0,
+          "Ondo": 62.5,
+          "Ekiti": 62.0,
+          "Others": 64.5
+        }
+      }
+
+    },
+
+    "Law": {
+
+      "Law": {
+        "merit": 78.225,
+        "catchment": {
+          "Lagos": 75.0,
+          "Ogun": 76.0,
+          "Oyo": 77.0,
+          "Osun": 77.5,
+          "Ondo": 77.0,
+          "Ekiti": 76.5,
+          "Others": 78.225
+        }
+      }
+
+    },
+
+    "Pharmacy": {
+
+      "Pharmacy": {
+        "merit": 76.4,
+        "catchment": {
+          "Lagos": 73.0,
+          "Ogun": 74.0,
+          "Oyo": 75.0,
+          "Osun": 75.5,
+          "Ondo": 75.0,
+          "Ekiti": 74.5,
+          "Others": 76.4
+        }
+      }
+
+    }
+  }
+}
